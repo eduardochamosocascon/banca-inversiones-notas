@@ -14,6 +14,16 @@
 | ROE | Rentabilidad sobre fondos propios |
 | Yield | Rentabilidad por dividendo |
 
+## Glosario básico
+
+| Término | Definición |
+|---------|-----------|
+| Activo | Bien o derecho con valor económico que posee una persona o empresa |
+| Pasivo | Deuda u obligación financiera pendiente de pago |
+| Liquidez | Facilidad para convertir un activo en dinero sin pérdida de valor |
+| Volatilidad | Medida de la variación del precio de un activo en el tiempo |
+| Diversificación | Distribución de inversiones en distintos activos para reducir el riesgo |
+
 ## Sitios de referencia
 
 - Banco de España — supervisión bancaria y estadísticas
